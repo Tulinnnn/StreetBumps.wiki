@@ -47,7 +47,7 @@ override fun onSensorChanged(event: SensorEvent) {
 * Sabit cihaz, cihazın ivmesine karşılık gelen +9.81 ivme değerine sahip olacaktır (0 m/<img src="https://latex.codecogs.com/svg.image?s^{2}" title="s^{2}" /> eksi yerçekimi kuvveti, -9.81 m/<img src="https://latex.codecogs.com/svg.image?s^{2}" title="s^{2}" /> ).
 
 
-# Accelerometer Sensörünün Projeye İmplementesyonu
+# Accelerometer Sensörünün Proje İmplementesyonu
 
 Uygulamada ivmeölçer sensör verisi okunarak değişiklik algılandığında;
 *  X ekseninde algılanan pozitif yönlü ani  değişiklikler "Sol tarafta çukur",
