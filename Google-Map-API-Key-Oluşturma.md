@@ -1,7 +1,9 @@
 # "Cloud Console" Üzerinden Kurulum
 Aşağıdaki linke tıklayınız, karşınıza çıkan sekmeleri tıklayarak gerekli Cloud Console kurulum adımlarını tamamlayın:
+
 [CLoud Console](https://console.cloud.google.com)
 
+![](https://github.com/Tulinnnn/StreetBumps/blob/master/CloudConsole.png)
 
 ## Uygulamanıza "API KEY" Ekleyin
 Bu bölüm, uygulamanız tarafından daha güvenli bir şekilde başvurulabilmesi için API KEY nasıl depolayacağınızı açıklar. API KEY sürüm kontrol sisteminizde kontrol etmemelisiniz, bu nedenle projenizin kök dizininde bulunan local.properties dosyasında saklamanızı öneririz. 
