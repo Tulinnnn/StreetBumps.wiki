@@ -49,12 +49,11 @@ override fun onSensorChanged(event: SensorEvent) {
 
 # Accelerometer Sensörünün Proje İmplementesyonu
 
-Uygulamada ivmeölçer sensör verisi okunarak değişiklik algılandığında;
-*  X ekseninde algılanan pozitif yönlü ani  değişiklikler "Sol tarafta çukur",
-*  X ekseninde algılanan negatif yönlü değişiklikler "Sağ  tarafta çukur", 
-*  Y ekseninde algılanan pozitif yönlü ani  değişiklikler "Sol tarafta tümsek",
-*  Y ekseninde algılanan negatif yönlü değişiklikler "Sağ tarafta tümsek",
-  olarak sınıflandırılmıştır.
+![](https://github.com/Tulinnnn/StreetBumps/blob/master/xyz.png)
+> Uygulamada ivmeölçer sensör verisi okunarak değişiklik algılandığında; 
+> *  X ekseninde algılanan pozitif yönlü ani  değişiklikler "Sol tarafta çukur",
+> *  X ekseninde algılanan negatif yönlü değişiklikler "Sağ  tarafta çukur", 
+> *  Y ekseninde algılanan pozitif yönlü ani  değişiklikler "Sol tarafta tümsek",*  Y ekseninde algılanan negatif yönlü değişiklikler "Sağ tarafta tümsek",  olarak sınıflandırılmıştır.
 
 
 ```
