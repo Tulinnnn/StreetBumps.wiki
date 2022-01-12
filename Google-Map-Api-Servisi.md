@@ -3,7 +3,7 @@ Android Studio için Google Haritalar şablonunu kullanarak bir harita görünt�
 ## Geliştirme Ortamını Aayarlayın
 1.Android Studio gerekli. Henüz yapmadıysanız, indirin ve yükleyin.
 2.Google Play hizmetleri SDK'sını Android Studio'ya ekleyin. Android için Haritalar SDK'sı, SDK Yöneticisi aracılığıyla ekleyebileceğiniz Google Play hizmetleri SDK'sının bir parçası olarak dağıtılır.
-##Bir Android Cihazı Kurun
+## Bir Android Cihazı Kurun
 Android için Haritalar SDK'sını kullanan bir uygulamayı çalıştırmak için, bunu bir Android cihaza veya Android 4.0 veya sonraki bir sürümünü temel alan ve Google API'lerini içeren bir Android öykünücüsüne dağıtmanız gerekir.
 * Bir Android öykünücüsü kullanmak için, Android Studio ile birlikte gelen Android Sanal Aygıt (AVD) Yöneticisini kullanarak sanal bir aygıt oluşturabilir ve öykünücüyü yükleyebilirsiniz.
 ![](https://github.com/Tulinnnn/StreetBumps/blob/master/ADK.png)
